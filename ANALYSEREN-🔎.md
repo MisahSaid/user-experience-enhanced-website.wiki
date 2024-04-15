@@ -13,3 +13,8 @@ Het doel van deze opdracht is om met client-side scripting je website te verrijk
 Dus wat ik nu gaan doen deze sprint, is het verder werken aan "Als gebruiker wil ik mijn instellingen kunnen opslaan." door styling toe te voegen en POST te gebruiken en uiteindelijk wat JS toe te voegen. Zodat ik het gedeelte 'instellingen kunnen opslaan' kan nabootsen.  
 
 Verder wil ik een begin gaan maken aan "Als gebruiker wil ik een playlist kunnen aanmaken".
+
+***
+
+### 'Als gebruiker wil ik mijn instellingen kunnen opslaan'
+Waar ben ik gebleven en waar moet ik nog aan werken?

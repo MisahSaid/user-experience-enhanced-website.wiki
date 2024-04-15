@@ -9,3 +9,7 @@ Teken de interactie voor de user story in een wireflow. Bedenk en schets verschi
 ![WhatsApp Image 2024-04-15 at 12 48 00 (1)](https://github.com/MisahSaid/user-experience-enhanced-website/assets/144008464/8ff01ebf-7740-45d7-ab9f-c3d2bd5367c2)
 > blablaba
 
+
+***
+
+# UML Diagram

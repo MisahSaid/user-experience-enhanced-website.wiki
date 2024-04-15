@@ -17,7 +17,9 @@ Verder wil ik een begin gaan maken aan "Als gebruiker wil ik een playlist kunnen
 ## Planning
 
 Week 1: Verder werken aan oude user story;
+
 Week 2: afmaken oude userstory + start nieuwe user story;
+
 week 3: zorgen dat PE van nieuwe userstory staat.
 
 ***

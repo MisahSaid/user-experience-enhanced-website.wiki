@@ -10,6 +10,7 @@ Welke features ga ik testen? **Javascript en kleur en kleurenblind.**
 Welke site ga ik testen? [Yo-Yo Fresh Tea Bar](https://www.yoyofreshtea.com/)
 
 ### JavaScript 🔌
+Onderzoek wat er gebeurt als JavaScript uit staat, het niet goed doet of wordt geblokkeerd in verband met veiligheids-instellingen. Doet alles het nog? Werk het menu goed? Kun je formulieren nog wel gebruiken?
 
 ### Kleur & Kleurenblind 🎨👩‍🎨
 Onderzoek of een website het nog goed doet als er geen kleur kan worden getoond, of als een gebruiker kleurenblind is.

@@ -20,24 +20,18 @@ Ik heb behulp met een app gekeken naar hoe het eruit zou zien, ik heb 4 momenten
 1. Text en img, een moment waarin je een afbeelding ziet met een bijhoorende text;
 1. Het menu, hoe het menu gepresenteerd word. 
 
-**Beginscherm**
-Dit is wat een 'normaal' persoon zou zien als je de pagina opent.
-<img width="auto" height="250" alt="Screenshot 2024-04-17 at 11 16 16" src="https://github.com/MisahSaid/user-experience-enhanced-website/assets/144008464/b8ffec52-f637-4f04-a332-af6e92f30f5a">
+#### Home - overzicht
+![Home - overzicht](https://github.com/MisahSaid/user-experience-enhanced-website/assets/144008464/e92824f5-792a-46e7-8411-151f65d54c53)
 
-* Deuteranopia
+#### Highlight
+![highlight](https://github.com/MisahSaid/user-experience-enhanced-website/assets/144008464/79ad479e-0551-4d05-adea-135330eec23a)
 
-Dit is wat iemand ziet met deuteranopia, dit is de meest voorkomende kleurenblind soort. 
+#### Subpagina - menu
+![Sub pagina - menu](https://github.com/MisahSaid/user-experience-enhanced-website/assets/144008464/ea7d650d-9ce5-4571-b8a1-4fc617b1becf)
 
-<img width="auto" height="250" alt="Screenshot 2024-04-17 at 11 21 57" src="https://github.com/MisahSaid/user-experience-enhanced-website/assets/144008464/f359d2ba-1400-42bd-ad06-bf7f6153b180">
+#### menu
+![menu](https://github.com/MisahSaid/user-experience-enhanced-website/assets/144008464/a1924035-2ebd-4e92-95ea-307fa10b3a2a)
 
-* Protanopia
-<img width="auto" height="250" alt="Screenshot 2024-04-17 at 11 22 01" src="https://github.com/MisahSaid/user-experience-enhanced-website/assets/144008464/04671fe4-074b-42f4-bf18-8735276ffb0e">
-
-* Tritanopia
-<img width="auto" height="250" alt="Screenshot 2024-04-17 at 11 22 04" src="https://github.com/MisahSaid/user-experience-enhanced-website/assets/144008464/07c504f4-2514-4a5c-840b-57d3f826cd5a">
-
-* Greyscale, oftewel geen kleur
-<img width="auto" height="250" alt="Screenshot 2024-04-17 at 11 22 08" src="https://github.com/MisahSaid/user-experience-enhanced-website/assets/144008464/4c3b1c88-19a1-4ad8-acd5-9f803c67e48e">
 
 #### Bronnen 
 1. [Microsoft](https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/accessibility/test-color-blindness)

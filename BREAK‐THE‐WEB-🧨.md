@@ -15,6 +15,13 @@ Onderzoek wat er gebeurt als JavaScript uit staat, het niet goed doet of wordt g
 #### Kiekje met JS
 [watch hihi](https://youtu.be/8ZXR7nzqnmQ)
 
+
+#### Yo-Yo zonder JS
+[effort - is insane](https://youtu.be/wQliob7dsAk)
+
+#### Conclusie 
+Zonder JS werkt eigenlijk de website niet, ja sommige features werken 1/2 dingen maar zover komt een normale gebruiker al niet. Aangezien het zo slecht is voordat je bij het punt komt wat werkt
+
 #### Bronnen 
 [Chrome](https://developer.chrome.com/docs/devtools/javascript/disable)
 

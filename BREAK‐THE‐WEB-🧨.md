@@ -27,6 +27,7 @@ Dit is wat een 'normaal' persoon zou zien als je de pagina opent.
 * Deuteranopia
 
 Dit is wat iemand ziet met deuteranopia, dit is de meest voorkomende kleurenblind soort. 
+
 <img width="auto" height="250" alt="Screenshot 2024-04-17 at 11 21 57" src="https://github.com/MisahSaid/user-experience-enhanced-website/assets/144008464/f359d2ba-1400-42bd-ad06-bf7f6153b180">
 
 * Protanopia
@@ -37,8 +38,6 @@ Dit is wat iemand ziet met deuteranopia, dit is de meest voorkomende kleurenblin
 
 * Greyscale, oftewel geen kleur
 <img width="auto" height="250" alt="Screenshot 2024-04-17 at 11 22 08" src="https://github.com/MisahSaid/user-experience-enhanced-website/assets/144008464/4c3b1c88-19a1-4ad8-acd5-9f803c67e48e">
-
-
 
 #### Bronnen 
 1. [Microsoft](https://learn.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/accessibility/test-color-blindness)

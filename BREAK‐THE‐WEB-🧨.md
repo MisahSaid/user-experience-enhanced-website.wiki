@@ -2,8 +2,11 @@
 Het doel van deze opdracht is om erachter komen dat je misschien aannames hebt die niet kloppen, en om je in te laten leven in de eindgebruiker.
 
 
-## Onderzoek 
+## Onderzoek 👩‍💻
 Zoek uit hoe je de feature kan testen. Onderzoek de problemen, cijfers en/of meningen. Bedenk ook hoe je de problemen zou kunnen oplossen. Documenteer je bevindingen en geef een presentatie.
 
-Welke features ga ik testen? Javascript en kleur en kleurenblind. 
+Welke features ga ik testen? **Javascript en kleur en kleurenblind. **
 
+### JavaScript 🔌
+
+### Kleur & Kleurenblind 🎨👩‍🎨

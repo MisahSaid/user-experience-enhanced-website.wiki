@@ -19,3 +19,10 @@ Dit is terug te lezen in de algemene fase van [analyse](https://github.com/Misah
 
 ![WhatsApp Image 2024-04-15 at 12 48 00 (1)](https://github.com/MisahSaid/user-experience-enhanced-website/assets/144008464/ae919834-8ac9-48cd-8d6e-f5e6050f0e0f)
 
+## Bouwen
+
+Het doel is PE eerst.. Hoe begin je dus met PE eerst bouwen, in mijn ontwerp is het toevoegen van een playlist weergegeven in een pop up. Dit wilde ik gaan maken met een dialog. Ik heb eerst gekeken naar of dialog wel goed genoeg ondersteunt werd:
+<img width="1552" alt="Screenshot 2024-05-13 at 09 15 06" src="https://github.com/MisahSaid/user-experience-enhanced-website/assets/144008464/73a00c17-4fae-4536-8ec4-6c33e9ef538d">
+
+Opzich best maar toch kan het beter, daarom heb ik gekozen om een a (linkje) te gebruiken en als de browser dialog ondersteunt dialog te gebruiken.
+

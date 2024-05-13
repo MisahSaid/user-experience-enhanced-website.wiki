@@ -47,3 +47,17 @@ Opzich best maar toch kan het beter, daarom heb ik gekozen om een a (linkje) te 
             dialog.close();
         }
 ```
+
+
+## Testen 
+
+Performance test, mobile:
+<img width="1062" alt="Screenshot 2024-05-13 at 12 30 49" src="https://github.com/MisahSaid/user-experience-enhanced-website/assets/144008464/daec4b57-4ec1-4307-8917-3e642dd882e7">
+<img width="1062" alt="Screenshot 2024-05-13 at 12 30 45" src="https://github.com/MisahSaid/user-experience-enhanced-website/assets/144008464/f8e2974a-f12f-4263-9fa7-77e76ab03e16">
+<img width="1062" alt="Screenshot 2024-05-13 at 12 30 42" src="https://github.com/MisahSaid/user-experience-enhanced-website/assets/144008464/13408396-4272-4af1-8a2e-c96be59e748a">
+
+Uit de test kwam 100%, maar er zijn wel 3 punten waar ik aan wil gaan werken:
+
+1.) Eliminate render-blocking resources;
+2.) Enable text compression.
+3.) Enable text remains visible during webfont load;

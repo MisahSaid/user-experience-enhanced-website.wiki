@@ -26,7 +26,7 @@ Het doel is PE eerst.. Hoe begin je dus met PE eerst bouwen, in mijn ontwerp is 
 
 Opzich best maar toch kan het beter, daarom heb ik gekozen om een a (linkje) te gebruiken en als de browser dialog ondersteunt dialog te gebruiken.
 
-```
+```js
         function showPlaylistDialog() {
             var dialog = document.getElementById("playlist-dialog");
             var showDialogButton = document.getElementById("show-dialog-button");

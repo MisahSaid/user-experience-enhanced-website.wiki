@@ -58,6 +58,6 @@ Performance test, mobile:
 
 Uit de test kwam 100%, maar er zijn wel 3 punten waar ik aan wil gaan werken:
 
-1.) Eliminate render-blocking resources;
-2.) Enable text compression.
-3.) Enable text remains visible during webfont load;
+1. Eliminate render-blocking resources;
+1. Enable text compression.
+1. Enable text remains visible during webfont load;
